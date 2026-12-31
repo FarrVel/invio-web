@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Invio — Invoice Rapi, DP Terkontrol, Lunas Lebih Cepat</title>
+  <meta name="description" content="Aplikasi invoice 100% offline untuk freelancer & UMKM Indonesia. Buat invoice ber-DP dalam 30 detik, lampirkan QRIS, ekspor PDF A4 & PNG, dan kirim via chat." />
+  <link rel="icon" type="image/png" href="assets/invio_icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Frosted Navigation -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#" class="brand" aria-label="Invio Beranda">
+        <span class="wordmark">invio<span class="dot">.</span></span>
+        <span class="badge-beta">v1.0 Android</span>
+      </a>
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="#fitur">Fitur</a>
+        <a href="#demo">Video Promo</a>
+        <a href="#paket">Paket</a>
+        <a href="#cara-install">Cara Install</a>
+        <a href="privacy.html">Privasi</a>
+      </nav>
+      <a href="downloads/invio-v1.0-android.apk" download class="btn btn-primary btn-sm">
+        Download APK
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="pill-tag">Early Access · Semua Fitur Pro Terbuka Gratis</div>
+          <h1>Kelola Invoice<br />Lebih Profesional</h1>
+          <p class="lead">
+            Invoice rapi, DP terkontrol, lunas lebih cepat. Dirancang khusus untuk freelancer dan UMKM Indonesia — tanpa wajib login, tanpa server cloud.
+          </p>
+          <div class="hero-actions">
+            <a href="downloads/invio-v1.0-android.apk" download class="btn btn-primary btn-lg">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Download untuk Android (.apk)
+            </a>
+            <a href="#demo" class="btn btn-outline btn-lg">
+              Tonton Video Promo
+            </a>
+          </div>
+          <div class="hero-meta">
+            <span>Android 8.0+ (arm64)</span>
+            <span>·</span>
+            <span>Gratis &amp; Tanpa Iklan</span>
+            <span>·</span>
+            <span>Data 100% di HP Anda</span>
+          </div>
+        </div>
+
+        <!-- Executive Fanned Invoice Visual -->
+        <div class="hero-visual" aria-hidden="true">
+          <div class="card-stack">
+            <div class="stack-card stack-back"></div>
+            <div class="stack-card stack-mid"></div>
+            <div class="stack-card stack-front">
+              <div class="fc-top">
+                <span class="fc-logo">invio<span class="fc-dot">.</span></span>
+                <span class="fc-status">LUNAS</span>
+              </div>
+              <div class="fc-mid">
+                <div class="fc-num">INV/2026/001</div>
+                <div class="fc-amount">Rp 3.250.000</div>
+                <div class="fc-sub">DP 50% · Terbayar penuh</div>
+              </div>
+              <div class="fc-bar"><div class="fc-bar-fill"></div></div>
+              <div class="fc-foot">
+                <div>
+                  <div class="fc-biz">Studio Karsa Visual</div>
+                  <div class="fc-cap">PDF A4 · PNG · Scan QRIS</div>
+                </div>
+                <div class="fc-qris">QRIS</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Strip -->
+    <section class="trust-strip">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <strong>100% Offline (SQLite)</strong>
+          <span>Bekerja di mode pesawat. Tidak ada data keuangan yang dikirim ke server luar.</span>
+        </div>
+        <div class="trust-item">
+          <strong>Kalkulasi Rupiah Presisi</strong>
+          <span>Hitung otomatis item, diskon nominal/%, dan DP 30%/50% tanpa salah hitung.</span>
+        </div>
+        <div class="trust-item">
+          <strong>Siap Kirim ke Klien</strong>
+          <span>Ekspor PDF A4 multi-halaman, gambar PNG 1080 px latar putih, lengkap dengan QRIS.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="fitur" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">FITUR UTAMA</div>
+          <h2>Semua yang Anda butuhkan untuk menagih dengan rapi</h2>
+          <p>Dirancang agar Anda bisa membuat, melacak, dan mengirim tagihan hanya dalam 30 detik.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="f-num">01</div>
+            <h3>Pelacakan DP &amp; Cicilan Otomatis</h3>
+            <p>Aktifkan DP 30%, 50%, atau nominal bebas. Status invoice otomatis bergerak dari <strong>Menunggu DP</strong> → <strong>DP Masuk</strong> → <strong>Lunas</strong> saat pembayaran dicatat.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="f-num">02</div>
+            <h3>Rekening Bank, E-Wallet &amp; QRIS</h3>
+            <p>Pilih bank atau e-wallet dari dropdown terstruktur dan lampirkan gambar <strong>QRIS</strong>. Otomatis tampil besar dan tajam di pratinjau A4 maupun file PDF/PNG.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="f-num">03</div>
+            <h3>Ekspor PDF A4 &amp; PNG 1080 px</h3>
+            <p>Hasil dokumen profesional lengkap dengan stempel <strong>LUNAS</strong> otomatis saat tagihan terbayar penuh. Latar PNG solid putih agar tetap jelas di chat mode gelap.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="f-num">04</div>
+            <h3>Template Pesan Tagihan Sopan</h3>
+            <p>Invio otomatis memilihkan draf pesan penagihan yang sopan sesuai status invoice (tagihan awal, pengingat jatuh tempo, atau konfirmasi lunas) siap kirim 1 ketuk.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video Promo Section -->
+    <section id="demo" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">LIHAT INVIO BERAKSI</div>
+          <h2>Tampilan bersih &amp; navigasi super mulus</h2>
+          <p>Tonton video demo 30 detik Full HD 60 FPS langsung di bawah ini.</p>
+        </div>
+
+        <div class="video-wrap">
+          <video controls playsinline preload="metadata" poster="assets/invio_icon.png" class="promo-video">
+            <source src="assets/invio-promo-landscape.mp4" type="video/mp4" />
+            Browser Anda tidak mendukung pemutar video HTML5.
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing / Free vs Pro -->
+    <section id="paket" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">PAKET TRANSPARAN</div>
+          <h2>Mulai gratis, upgrade saat bisnis berkembang</h2>
+          <p>Selama fase Early Access via Website, seluruh fitur inti dapat langsung digunakan gratis.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="price-card">
+            <div class="p-badge">Gratis</div>
+            <h3>Invio Free</h3>
+            <div class="p-price">Rp 0 <span>/ selamanya</span></div>
+            <ul class="p-list">
+              <li>Hingga 5 invoice baru per bulan</li>
+              <li>Kelola DP, diskon, &amp; pembayaran bertahap</li>
+              <li>Ekspor PDF A4 &amp; PNG 1080 px + QRIS</li>
+              <li>Template pesan tagihan otomatis</li>
+              <li>100% offline &amp; tanpa iklan</li>
+            </ul>
+            <a href="downloads/invio-v1.0-android.apk" download class="btn btn-outline btn-full">Download Gratis</a>
+          </div>
+
+          <div class="price-card price-card-pro">
+            <div class="p-badge p-badge-pro">Gratis di Early Access</div>
+            <h3>Invio Pro</h3>
+            <div class="p-price">Rp 0 <span>/ Early Access</span></div>
+            <div class="p-sub">Harga normal nanti di Play Store: Rp 19.000/bln atau Rp 119.000/thn</div>
+            <ul class="p-list">
+              <li><strong>Invoice tanpa batas</strong> setiap bulan</li>
+              <li>Tanpa watermark di dokumen PDF &amp; PNG</li>
+              <li>Pasang <strong>logo usaha</strong> &amp; <strong>tanda tangan digital</strong></li>
+              <li>Akses 4 tema warna dokumen eksekutif</li>
+              <li>Semua fitur Pro langsung aktif di APK Website ini</li>
+            </ul>
+            <a href="downloads/invio-v1.0-android.apk" download class="btn btn-primary btn-full">Download APK Pro Early Access</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How to Install APK -->
+    <section id="cara-install" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">PANDUAN INSTALASI</div>
+          <h2>Cara install Invio di HP Android (1 menit)</h2>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">1</span>
+            <h3>Download file APK</h3>
+            <p>Klik tombol <strong>Download untuk Android (.apk)</strong> di atas untuk mengunduh <code>invio-v1.0-android.apk</code>.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">2</span>
+            <h3>Izinkan sumber instalasi</h3>
+            <p>Ketuk file APK yang selesai diunduh. Jika diminta Android, aktifkan <em>"Izinkan dari sumber ini"</em> untuk browser Anda.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">3</span>
+            <h3>Buka &amp; mulai menagih</h3>
+            <p>Tekan <strong>Install</strong>, isi nama usaha serta rekening/QRIS Anda sekali saja, lalu buat invoice pertama dalam 30 detik.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="cta-banner">
+      <div class="container cta-inner">
+        <img src="assets/invio_icon.png" alt="Logo Invio" class="cta-icon" />
+        <h2>Siap kirim invoice yang lebih profesional?</h2>
+        <p>Unduh Invio v1.0 untuk Android — 100% offline, ringan, dan bebas iklan.</p>
+        <a href="downloads/invio-v1.0-android.apk" download class="btn btn-white btn-lg">
+          Download Invio v1.0 (.apk)
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <span class="wordmark">invio<span class="dot">.</span></span>
+        <p class="footer-note">Invoice rapi, DP terkontrol, lunas lebih cepat.</p>
+      </div>
+      <div class="footer-links">
+        <a href="privacy.html">Kebijakan Privasi</a>
+        <a href="#cara-install">Panduan Install</a>
+        <a href="downloads/invio-v1.0-android.apk" download>Download APK</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
